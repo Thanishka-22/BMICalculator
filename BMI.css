@@ -1,0 +1,109 @@
+/* ---------- RESET ---------- */
+* {
+  box-sizing: border-box;
+}
+
+/* ---------- FULL SCREEN FIX ---------- */
+html, body, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+}
+
+/* ---------- PAGE BACKGROUND ---------- */
+body {
+  font-family: Arial, sans-serif;
+  background: #cfd8dc;
+}
+
+/* ---------- CENTER CONTAINER ---------- */
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;              /* 🔥 THIS IS IMPORTANT */
+}
+
+/* ---------- BMI INPUT CARD ---------- */
+.box {
+  background: #5bafd3;
+  width: 320px;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* ---------- INPUT ---------- */
+.box input {
+  width: 100%;
+  padding: 10px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: none;
+}
+
+/* ---------- BUTTON ---------- */
+.box button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 12px;
+  background: #1976d2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.box button:hover {
+  background: #0d47a1;
+}
+
+/* ---------- RESULT CARD ---------- */
+.result-box {
+  background: #5bafd3;
+  width: 350px;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  text-align: center;
+}
+
+/* ---------- TEXT ---------- */
+.bmi-value {
+  font-size: 18px;
+  margin: 10px 0;
+}
+
+.status-text {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+/* ---------- IMAGE ---------- */
+.result-image {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  margin: 15px auto;
+  display: block;
+}
+
+/* ---------- RESULT BUTTON ---------- */
+.result-box button {
+  width: 100%;
+  padding: 10px;
+  background: green;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.result-box button:hover {
+  background: darkgreen;
+}
